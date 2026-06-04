@@ -1,4 +1,7 @@
 ## Hi there 👋
+I am Pearl Khoo, an Electrical Engineering undergraduate specialising in Robotics. I'm currently learning C++, and will move to NumPy and ROS2 after this. I'm planning to make use of GitHub for my future projects.
+
+**Email:** pearlkhoo88@gmail.com
 
 <!--
 **pearlkhoo/pearlkhoo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
