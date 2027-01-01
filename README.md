@@ -1,5 +1,5 @@
 ## Hi there 👋
-I am Pearl Khoo, an Electrical Engineering undergraduate specialising in Robotics. I'm currently learning C++, and will move to NumPy and ROS2 after this. I'm planning to make use of GitHub for my future projects.
+I am Khoo Jing Shan (Pearl), an Electrical Engineering undergraduate specialising in Robotics. I'm currently learning C/C++, and sharpening my Python programming. I'm using GitHub for personal electronics projects.
 
 **Email:** pearlkhoo88@gmail.com
 
